@@ -7,3 +7,4 @@ minimumReleaseAge: 2880
 minimumReleaseAgeExclude:
   - "@vercel/connect"
   - "@vercel/geistdocs"
+trustLockfile: true
